@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "nowistay",
+  "displayName": "Nowistay",
+  "version": "1.0.0",
+  "description": "Manage your vacation rentals from Antigravity: bookings, availability, prices, guest messages, reviews, cleaning missions and welcome guides in Nowistay.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What needs my attention today across my properties?",
+    "Show me the last messages from the guest arriving tomorrow and draft a reply.",
+    "Who is assigned to next week's cleanings?"
+  ],
+  "author": {
+    "name": "Nowistay",
+    "url": "https://www.nowistay.com"
+  },
+  "homepage": "https://www.nowistay.com",
+  "repository": "https://github.com/Nowistay/gemini",
+  "license": "MIT",
+  "keywords": [
+    "vacation-rental",
+    "short-term-rental",
+    "property-management",
+    "bookings",
+    "guest-messaging",
+    "hospitality"
+  ]
+}

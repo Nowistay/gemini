@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "nowistay": {
+      "serverUrl": "https://api.nowistay.com/mcp"
+    }
+  }
+}

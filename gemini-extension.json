@@ -1,0 +1,11 @@
+{
+  "name": "nowistay",
+  "version": "1.0.0",
+  "description": "Run your vacation rental business from Gemini CLI: bookings, availability, prices, guest messages, reviews, cleaning missions and welcome guides in Nowistay.",
+  "mcpServers": {
+    "nowistay": {
+      "type": "http",
+      "url": "https://api.nowistay.com/mcp"
+    }
+  }
+}
